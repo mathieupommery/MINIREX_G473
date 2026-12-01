@@ -1,0 +1,180 @@
+(footprint "PMZB150UNEYL"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "PMZB150UNEYL-2")
+	(tags "MOSFET (N-Channel)")
+	(property "Reference" "Q**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "4d0d51bd-3891-40b8-8f52-98eadc9e58c2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "PMZB150UNEYL"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "04b36234-0d51-4f46-a542-ea6223b33779")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e2d54d49-4447-4172-84cc-3545af018200")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1822f5c5-9886-4a0f-a69e-33a4fd9b7a73")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.43 -0.58)
+		(end -0.43 -0.58)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "77b1742a-ca10-467b-8e47-de8bbcc93a62")
+	)
+	(fp_line
+		(start -0.33 -0.58)
+		(end -0.33 -0.58)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4b6ab928-a922-459c-801c-25aae1ba6af2")
+	)
+	(fp_arc
+		(start -0.43 -0.58)
+		(mid -0.38 -0.63)
+		(end -0.33 -0.58)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "52678512-b254-4be3-94ae-579d0dd8bfff")
+	)
+	(fp_arc
+		(start -0.33 -0.58)
+		(mid -0.38 -0.53)
+		(end -0.43 -0.58)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "70b6c3d4-2360-4622-bdfb-9e45232415dd")
+	)
+	(fp_rect
+		(start -0.6 -0.42)
+		(end 0.64 0.43)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "90154811-e778-436e-841c-6d6b31c91a5a")
+	)
+	(fp_line
+		(start -0.5 -0.3)
+		(end 0.5 -0.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "eae5465a-3dfc-4b67-820c-8f1fb48b4159")
+	)
+	(fp_line
+		(start -0.5 0.3)
+		(end -0.5 -0.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1e485e47-d94e-477a-bfad-0b572eb92be4")
+	)
+	(fp_line
+		(start 0.5 -0.3)
+		(end 0.5 0.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ad5e402a-ad43-441c-81e3-fb0ba487ec93")
+	)
+	(fp_line
+		(start 0.5 0.3)
+		(end -0.5 0.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a0db81e4-310b-42ac-b3b9-de1ca9e05d0d")
+	)
+	(pad "1" smd rect
+		(at -0.35 -0.225 90)
+		(size 0.25 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9050988a-f37f-4ece-ae79-b3ab091794ac")
+	)
+	(pad "2" smd rect
+		(at -0.35 0.225 90)
+		(size 0.25 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "eb02667e-1288-42f1-9f74-36ff745555b6")
+	)
+	(pad "3" smd rect
+		(at 0.35 0)
+		(size 0.4 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7a8be2f7-7e6c-40a3-a204-678c8e4bb770")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/PMZB150UNEYL_51d25ec7b5.stp"
+		(offset
+			(xyz 0.7499999887 -0.4099999903 0.5699999843)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 0 -90)
+		)
+	)
+)

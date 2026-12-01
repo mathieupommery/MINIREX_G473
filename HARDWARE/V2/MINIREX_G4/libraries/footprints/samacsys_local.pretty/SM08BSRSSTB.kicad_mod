@@ -1,0 +1,129 @@
+(footprint "SM08BSRSSTB"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "SM08B-SRSS-TB-1")
+	(tags "Connector")
+	(property "Reference" "J**"
+		(at 0 -0.288 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b1df741e-c4fe-4995-9755-6e3910dde3e6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "SM08BSRSSTB"
+		(at 0 -0.288 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "e7a35819-bf8c-45f2-8736-bbd09b86647b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6f82bdb9-9716-496f-b3ca-a9fe6de96754")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "49cf7ee7-b5e0-4b6c-9c46-f1899fc06357")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd rect
+		(at -3.5 -2.288)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "00716415-daae-4bc5-ac07-6cac41f0b001")
+	)
+	(pad "2" smd rect
+		(at -2.5 -2.288)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "05dc2ec9-a6b4-435e-b3bc-c9170282732e")
+	)
+	(pad "3" smd rect
+		(at -1.5 -2.288)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "993be4fe-4661-40c1-be55-3b97ae322f2f")
+	)
+	(pad "4" smd rect
+		(at -0.5 -2.288)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "224f5f80-d71a-4128-ad02-16aab18deb75")
+	)
+	(pad "5" smd rect
+		(at 0.5 -2.288)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "dfc2732e-dc70-45c1-b462-ef85794eb9e9")
+	)
+	(pad "6" smd rect
+		(at 1.5 -2.288)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3ffbb1cc-ea9b-4c31-a181-0232ed243697")
+	)
+	(pad "7" smd rect
+		(at 2.5 -2.288)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9ac6bd58-9479-4578-afb3-3e2442c8c556")
+	)
+	(pad "8" smd rect
+		(at 3.5 -2.288)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d85a097b-a81f-4300-a30e-8b127fdce402")
+	)
+	(pad "9" smd rect
+		(at -4.8 1.588)
+		(size 1.2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1d39b44a-1f7f-4e15-9f7c-536a2d64e6c1")
+	)
+	(pad "10" smd rect
+		(at 4.8 1.588)
+		(size 1.2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "09f432be-bf4c-4ac7-a006-5e653f44c532")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/SM08B-SRSS-TB_5b1056bae7.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

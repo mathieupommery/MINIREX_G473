@@ -1,0 +1,117 @@
+(footprint "SM06BSRSSTB"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "SM06B-SRSS-TB-2")
+	(tags "Connector")
+	(property "Reference" "J**"
+		(at 0 -0.287 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "145a671f-fe2b-4a3e-80d9-e351ba46c847")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "SM06BSRSSTB"
+		(at 0 -0.287 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "ffaad03f-7c7a-4d9a-9c64-fc05b376d700")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "302d5da5-d51d-4dcf-8c59-f8f7d4e45ccd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "213c2783-f9f1-4169-962f-3441ebcc4b34")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd rect
+		(at -2.5 -2.287)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "64977b35-950a-400c-a581-c0846abc2d3e")
+	)
+	(pad "2" smd rect
+		(at -1.5 -2.287)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f5c7fff8-d441-41ee-b4f8-0ba52f810c2a")
+	)
+	(pad "3" smd rect
+		(at -0.5 -2.287)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "56ceb3bf-132d-41d6-a0c9-155847cf1778")
+	)
+	(pad "4" smd rect
+		(at 0.5 -2.287)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6887e250-9925-41d6-b8e9-c3127a13cdb5")
+	)
+	(pad "5" smd rect
+		(at 1.5 -2.287)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "dea348dd-07a4-44bf-a894-59703ccb8122")
+	)
+	(pad "6" smd rect
+		(at 2.5 -2.287)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1bdb936a-3684-4330-b7a8-da100a6b5eb6")
+	)
+	(pad "MP1" smd rect
+		(at -3 1.588)
+		(size 1.2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2e7a4763-e55e-4e7a-a507-2c6da1728315")
+	)
+	(pad "MP2" smd rect
+		(at 3 1.588)
+		(size 1.2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "32183479-500b-4cb6-9098-19c4e24e112b")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/SM06B-SRSS-TB_52d6dc55c5.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

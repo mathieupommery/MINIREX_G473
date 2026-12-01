@@ -1,0 +1,212 @@
+(footprint "2N7002KQBZ"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "2N7002KQBZ")
+	(tags "MOSFET (N-Channel)")
+	(property "Reference" "Q1"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6d7ddab2-d790-460c-9e4e-894f986342d6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "2N7002KQBZ"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "4f39b97d-04b0-4d2e-8f94-713568a7d029")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/2N7002KQB.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "994be62b-4c01-4029-9add-a0252185e8f4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "N-Channel 60 V 720mA (Ta) 420mW (Ta), 4.2W (Tc) Surface Mount, Wettable Flank DFN1110D-3"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "55c29355-1607-49ea-8ab1-0758bef11f0c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Height" "0.5"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "901ba19a-4498-4904-83c1-5f1ea3984e94")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Part Number" "771-2N7002KQBZ"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d8cc847d-81a2-4f60-9b28-204d7476dce1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Nexperia/2N7002KQBZ?qs=A6eO%252BMLsxmQEVgBEiM5VjQ%3D%3D"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bb7e71d7-3b1e-4ddf-9bb9-3a5dad2c66be")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Name" "Nexperia"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f6e7fc1a-fbb5-4bab-a08a-16563bb43f2b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Part_Number" "2N7002KQBZ"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cfe4781a-0864-4bc1-bf08-8d7df6a81fde")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "MINIREX_G4.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.7 -0.84)
+		(end 0.68 0.91)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e471ae3f-4d43-4727-a6fd-e68f60cc5383")
+	)
+	(fp_line
+		(start -0.55 -0.5)
+		(end -0.55 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "583dc2d7-eec0-44e3-a5f0-b85eb1a25520")
+	)
+	(fp_line
+		(start -0.55 0.5)
+		(end 0.55 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "28a5265d-d791-4bf2-ac15-1169b931d840")
+	)
+	(fp_line
+		(start 0.55 -0.5)
+		(end -0.55 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "226d7afb-5914-4f4b-85d2-7759278996f1")
+	)
+	(fp_line
+		(start 0.55 0.5)
+		(end 0.55 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5f107fac-1224-46c9-966c-939d521e571f")
+	)
+	(pad "1" smd rect
+		(at -0.325 0.5)
+		(size 0.35 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7613cf74-c8f9-4de3-ac4d-7ce84047ae5d")
+	)
+	(pad "2" smd rect
+		(at 0.325 0.5)
+		(size 0.35 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b3e18d90-fff4-4601-85b2-eaff3ef5344a")
+	)
+	(pad "3" smd rect
+		(at 0 -0.19 90)
+		(size 0.44 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "85597aa7-67d9-4550-805b-e590dc1ab6f9")
+	)
+	(pad "4" smd rect
+		(at 0 -0.58)
+		(size 0.3 0.34)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "793bc663-b8ca-4cd5-8849-35fa989b1856")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/2N7002KQBZ_cae4042a0c.stp"
+		(offset
+			(xyz -0.4199999806 -0.7799999597 0.5799999746)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 0 0)
+		)
+	)
+)

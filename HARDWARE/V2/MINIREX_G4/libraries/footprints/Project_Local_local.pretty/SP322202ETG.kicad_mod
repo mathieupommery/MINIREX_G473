@@ -1,0 +1,342 @@
+(footprint "SP322202ETG"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SP3222-02ETG-3")
+	(tags "TVS Diode (Uni-directional)")
+	(property "Reference" "D1"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "666eb998-56e2-49c2-857e-6ebf3b380bcf")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "TPSP3222-02ETG"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3093f534-f33c-4e0d-944d-43b28073d3a4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sp3222_datasheet.pdf.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7c828935-2632-49d5-a67e-8e2f040e23de")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "10V (Typ) Clamp 3A Ipp Tvs Diode Surface Mount SOD-883"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "00a4f178-e64b-4e08-9ea9-384e8b7c0b4f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Height" "0.55"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e1b9a2c1-2353-4d71-866b-962067b6b5bd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Name" "LITTELFUSE"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "30e6d605-a710-4a90-b7fd-283bb2931268")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Part_Number" "TPSP3222-02ETG"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "35855d65-82cf-46f1-b353-7537f520138e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Part Number" "576-SP3222-02ETG"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ae94cb70-dead-4a0a-b97d-b01a665dcf7e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Littelfuse/SP3222-02ETG?qs=5aG0NVq1C4x8KoJQa5l9oA%3D%3D"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bef93817-ec3e-46a8-8c5a-c094fbf450d1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Arrow Part Number" "SP3222-02ETG"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "42dff726-a8a9-4489-b5f4-6a003380813d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Arrow Price/Stock" "https://www.arrow.com/en/products/sp3222-02etg/littelfuse?utm_currency=USD&region=europe"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f4fd3802-e1bc-464e-ada4-ac674f64115e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Field5" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fd766cce-7354-4564-83d9-a5eaddf681a1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PRICE(1U)" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f80687ee-932a-4b6e-b5ed-90fd29741dec")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PRICE(100u)" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3b618ba9-1f5e-4289-80d0-38f7d8d2b476")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part Number" "C47117640"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eafe05ec-8e38-427e-b979-ea48b8911a08")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Price 1u" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e91aa813-0cb6-4b43-a28d-922e1539b0eb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/Power supply/")
+	(sheetfile "untitled.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.22 0.71)
+		(end -0.22 0.71)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8476c8f9-0ccf-4866-b8e7-ecc0dc7a1d2b")
+	)
+	(fp_line
+		(start -0.12 0.71)
+		(end -0.12 0.71)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6346ca13-06b4-450f-8edf-d594072e5f06")
+	)
+	(fp_arc
+		(start -0.22 0.71)
+		(mid -0.17 0.66)
+		(end -0.12 0.71)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b3f3a1af-ab91-44a1-bdb4-b73593f14347")
+	)
+	(fp_arc
+		(start -0.12 0.71)
+		(mid -0.17 0.76)
+		(end -0.22 0.71)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e1f87d63-998d-4f3b-ba5a-48c0066a68b3")
+	)
+	(fp_rect
+		(start -0.39 -0.57)
+		(end 0.39 0.87)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "ff5f1457-888f-4494-b7bd-d61d25831b16")
+	)
+	(fp_line
+		(start -0.3 -0.5)
+		(end 0.3 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "69945548-4f91-40e3-b192-b316d6fb62e0")
+	)
+	(fp_line
+		(start -0.3 0.5)
+		(end -0.3 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "012209b6-d2ec-430e-a0d8-8e477fb69fc5")
+	)
+	(fp_line
+		(start 0.3 -0.5)
+		(end 0.3 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "69e1da85-d3b1-446d-b5ba-3a91142ff7c3")
+	)
+	(fp_line
+		(start 0.3 0.5)
+		(end -0.3 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6584e99e-2c42-4ac7-96b0-b6ba8447e087")
+	)
+	(pad "1" smd rect
+		(at -0.175 0.325)
+		(size 0.225 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "30ed74b2-29bd-4dfa-ae82-2684180e79e6")
+	)
+	(pad "2" smd rect
+		(at 0.175 0.325)
+		(size 0.225 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5d8ea967-46e7-4bfb-906a-56479386cf33")
+	)
+	(pad "3" smd rect
+		(at 0 -0.325 90)
+		(size 0.35 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(zone_connect 1)
+		(thermal_bridge_width 0.2)
+		(thermal_gap 0.127)
+		(uuid "1e46288b-47bd-4064-b3ae-2c069980998c")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/SP3222-02ETG_d3601a80df.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

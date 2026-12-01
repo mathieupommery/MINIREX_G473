@@ -1,0 +1,180 @@
+(footprint "SP322202ETG"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "SP3222-02ETG-3")
+	(tags "TVS Diode (Uni-directional)")
+	(property "Reference" "D**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "78a78dc6-446b-4e18-ac19-47ce88efb478")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "SP322202ETG"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "0b5b62a5-66cf-47b8-93bd-f95d3a28c113")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4f4dbe88-8b9f-4626-a8cd-6e33d1497613")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d3acaf42-4fd2-4b36-8fa8-c4ad3bf22919")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.22 0.71)
+		(end -0.22 0.71)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1176b0fa-3a78-4fac-bc6a-6823f2fafa2b")
+	)
+	(fp_line
+		(start -0.12 0.71)
+		(end -0.12 0.71)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "720c7f48-c676-47e2-b9be-2b4288da8ccb")
+	)
+	(fp_arc
+		(start -0.22 0.71)
+		(mid -0.17 0.66)
+		(end -0.12 0.71)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a33af780-8d41-40d3-93c0-d1ecbd3eaf66")
+	)
+	(fp_arc
+		(start -0.12 0.71)
+		(mid -0.17 0.76)
+		(end -0.22 0.71)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "665d5d33-3eaa-42f3-ae90-f4d6dc8f3e0f")
+	)
+	(fp_rect
+		(start -0.39 -0.57)
+		(end 0.39 0.87)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "31844b3e-eef4-4051-ab7c-46f216a9319a")
+	)
+	(fp_line
+		(start -0.3 -0.5)
+		(end 0.3 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2b511032-753e-41ca-8859-6efa02573d57")
+	)
+	(fp_line
+		(start -0.3 0.5)
+		(end -0.3 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fa37df21-4b8a-409c-b270-36abf7b0fef7")
+	)
+	(fp_line
+		(start 0.3 -0.5)
+		(end 0.3 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a023cd71-347c-478a-893e-13d762ce82df")
+	)
+	(fp_line
+		(start 0.3 0.5)
+		(end -0.3 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "dddd7ce0-63e6-4da8-924f-0d29fd17e1c6")
+	)
+	(pad "1" smd rect
+		(at -0.175 0.325)
+		(size 0.225 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bfdccfcb-b0cc-4298-912e-083e80e720b0")
+	)
+	(pad "2" smd rect
+		(at 0.175 0.325)
+		(size 0.225 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f19d678e-944a-42cb-b3a2-7a55202aa6f0")
+	)
+	(pad "3" smd rect
+		(at 0 -0.325 90)
+		(size 0.35 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3b9be3df-3a59-4e2f-a4fd-15abd5e60d42")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/SP3222-02ETG_d3601a80df.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

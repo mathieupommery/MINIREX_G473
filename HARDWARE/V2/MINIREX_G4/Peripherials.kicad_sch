@@ -146,7 +146,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "minirex_g4:C_Small"
+		(symbol "minirex_g4_local:C_Small"
 			(pin_numbers
 				(hide yes)
 			)
@@ -302,7 +302,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "minirex_g4:GND"
+		(symbol "minirex_g4_local:GND"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -417,7 +417,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "minirex_g4:ICM-42688-P"
+		(symbol "minirex_g4_local:ICM-42688-P"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -445,7 +445,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "IIM42352"
+			(property "Footprint" "Project_Local_local:IIM42352"
 				(at 62.23 -59.36 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -807,7 +807,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "minirex_g4:MX25R1635FZUIH0"
+		(symbol "minirex_g4_local:MX25R1635FZUIH0"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -835,7 +835,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "SON50P300X200X60-9N"
+			(property "Footprint" "Project_Local_local:SON50P300X200X60-9N"
 				(at 41.91 -94.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1131,7 +1131,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "minirex_g4:R_Small"
+		(symbol "minirex_g4_local:R_Small"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1952,7 +1952,7 @@
 		)
 	)
 	(symbol
-		(lib_id "minirex_g4:C_Small")
+		(lib_id "minirex_g4_local:C_Small")
 		(at 171.45 134.62 0)
 		(unit 1)
 		(body_style 1)
@@ -1985,7 +1985,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD_local:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 171.45 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -2122,7 +2122,7 @@
 		)
 	)
 	(symbol
-		(lib_id "minirex_g4:GND")
+		(lib_id "minirex_g4_local:GND")
 		(at 80.01 106.68 0)
 		(unit 1)
 		(body_style 1)
@@ -2199,7 +2199,7 @@
 		)
 	)
 	(symbol
-		(lib_id "minirex_g4:R_Small")
+		(lib_id "minirex_g4_local:R_Small")
 		(at 209.55 121.92 180)
 		(unit 1)
 		(body_style 1)
@@ -2233,7 +2233,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD_local:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 209.55 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -2370,7 +2370,7 @@
 		)
 	)
 	(symbol
-		(lib_id "minirex_g4:GND")
+		(lib_id "minirex_g4_local:GND")
 		(at 171.45 137.16 0)
 		(unit 1)
 		(body_style 1)
@@ -2449,7 +2449,7 @@
 	)
 	(symbol
 		(lib_name "R_Small_1")
-		(lib_id "minirex_g4:R_Small_1")
+		(lib_id "minirex_g4_local:R_Small_1")
 		(at 86.36 35.56 90)
 		(unit 1)
 		(body_style 1)
@@ -2481,7 +2481,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD_local:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 86.36 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -2618,7 +2618,7 @@
 		)
 	)
 	(symbol
-		(lib_id "minirex_g4:GND")
+		(lib_id "minirex_g4_local:GND")
 		(at 77.47 106.68 0)
 		(unit 1)
 		(body_style 1)
@@ -2696,7 +2696,7 @@
 		)
 	)
 	(symbol
-		(lib_id "minirex_g4:GND")
+		(lib_id "minirex_g4_local:GND")
 		(at 125.73 95.25 0)
 		(unit 1)
 		(body_style 1)
@@ -2774,7 +2774,7 @@
 		)
 	)
 	(symbol
-		(lib_id "minirex_g4:C_Small")
+		(lib_id "minirex_g4_local:C_Small")
 		(at 130.81 92.71 0)
 		(unit 1)
 		(body_style 1)
@@ -2807,7 +2807,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD_local:C_0402_1005Metric"
 			(at 130.81 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -2944,7 +2944,7 @@
 		)
 	)
 	(symbol
-		(lib_id "minirex_g4:ICM-42688-P")
+		(lib_id "minirex_g4_local:ICM-42688-P")
 		(at 44.45 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -2977,7 +2977,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "samacsys:IIM42352"
+		(property "Footprint" "samacsys_local:IIM42352"
 			(at 106.68 140.64 0)
 			(hide yes)
 			(show_name no)
@@ -3179,7 +3179,7 @@
 		)
 	)
 	(symbol
-		(lib_id "minirex_g4:GND")
+		(lib_id "minirex_g4_local:GND")
 		(at 209.55 135.89 270)
 		(unit 1)
 		(body_style 1)
@@ -3258,7 +3258,7 @@
 		)
 	)
 	(symbol
-		(lib_id "minirex_g4:C_Small")
+		(lib_id "minirex_g4_local:C_Small")
 		(at 67.31 114.3 0)
 		(unit 1)
 		(body_style 1)
@@ -3291,7 +3291,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD_local:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 67.31 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -3428,7 +3428,7 @@
 		)
 	)
 	(symbol
-		(lib_id "minirex_g4:GND")
+		(lib_id "minirex_g4_local:GND")
 		(at 232.41 148.59 0)
 		(unit 1)
 		(body_style 1)
@@ -3507,7 +3507,7 @@
 		)
 	)
 	(symbol
-		(lib_id "minirex_g4:GND")
+		(lib_id "minirex_g4_local:GND")
 		(at 110.49 81.28 90)
 		(unit 1)
 		(body_style 1)
@@ -3586,7 +3586,7 @@
 		)
 	)
 	(symbol
-		(lib_id "minirex_g4:MX25R1635FZUIH0")
+		(lib_id "minirex_g4_local:MX25R1635FZUIH0")
 		(at 209.55 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -3617,7 +3617,7 @@
 				)
 			)
 		)
-		(property "Footprint" "samacsys2:SON50P300X200X60-9N"
+		(property "Footprint" "samacsys2_local:SON50P300X200X60-9N"
 			(at 251.46 223.19 0)
 			(hide yes)
 			(show_name no)
@@ -3828,7 +3828,7 @@
 		)
 	)
 	(symbol
-		(lib_id "minirex_g4:GND")
+		(lib_id "minirex_g4_local:GND")
 		(at 67.31 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -3906,7 +3906,7 @@
 		)
 	)
 	(symbol
-		(lib_id "minirex_g4:C_Small")
+		(lib_id "minirex_g4_local:C_Small")
 		(at 116.84 92.71 0)
 		(unit 1)
 		(body_style 1)
@@ -3939,7 +3939,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD_local:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 116.84 92.71 0)
 			(hide yes)
 			(show_name no)

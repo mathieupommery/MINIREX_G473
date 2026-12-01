@@ -807,7 +807,7 @@
       {
         "filename": "MINIREX_G4.kicad_sch",
         "name": "MINIREX_G4",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "61daacfc-87c7-44e7-aaaa-5f4739cb2045"
       }
     ],
     "used_designators": "",
@@ -816,7 +816,7 @@
   "sheets": [
     [
       "61daacfc-87c7-44e7-aaaa-5f4739cb2045",
-      "Root"
+      "MINIREX_G4"
     ],
     [
       "631741d3-3738-4e2e-984a-3f8739ed80a0",

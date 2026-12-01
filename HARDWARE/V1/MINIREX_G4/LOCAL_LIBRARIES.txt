@@ -1,0 +1,5 @@
+Bibliothèques autonomes : libraries/symbols, libraries/footprints, 3dmodels.
+Ouvrir le fichier .kicad_pro. Bibliothèques suffixées _local.
+Seuls les identifiants de bibliothèque et chemins 3D ont été modifiés dans les schémas/PCB.
+Le modèle QFN EP5.6 était introuvable. Remplacé par le STEP QFN EP5.15 correspondant au modèle déjà désigné dans minirex_g4.pretty ; empreinte cuivre inchangée.
+Vérifications de portabilité et lecture KiCad effectuées ; pas de validation électrique ERC/DRC.

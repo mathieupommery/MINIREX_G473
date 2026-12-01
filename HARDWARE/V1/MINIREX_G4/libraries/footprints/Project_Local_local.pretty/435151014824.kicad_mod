@@ -1,0 +1,286 @@
+(footprint "435151014824"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "435151014824-2")
+	(tags "Switch")
+	(property "Reference" "S3"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "0fc0d201-2ca6-4d69-9adc-458f2f547af5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "435151014824"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b3747402-435d-48f6-b3a6-85f801fd3b5d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" "https://componentsearchengine.com/Datasheets/2/435151014824.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d8b0907c-1a54-46a5-bb44-55f78fdc0a5d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Tactile Switches WS-TASV Tact Switch"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7ab6fb55-3238-46b8-9ac9-11f2f37951d9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Height" "1.4"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b02be1bc-67df-4d45-b157-9a3d9b34e8e5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Part Number" "710-435151014824"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0e43f925-35fe-4ddc-b192-7a0829ff22fd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/435151014824?qs=OlC7AqGiEDkCCtReGm3ZVw%3D%3D"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fa3e1200-4ddd-476e-a4e3-eb13a6a8aebe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Name" "Wurth Elektronik"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a3b0e3ec-e358-49dc-9c53-be8566d9ace1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Part_Number" "435151014824"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0cb10fc7-b341-4845-84f7-997e3e61587e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "MINIREX_G4.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.4 -0.9)
+		(end -2.4 -0.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0517f71d-81ff-48fd-b347-8940c9d22bda")
+	)
+	(fp_line
+		(start -2.4 -0.8)
+		(end -2.4 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "151e07aa-c243-47c8-9baf-a3938b9a8407")
+	)
+	(fp_line
+		(start -1 -1.3)
+		(end 1 -1.3)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d59d08eb-f5f2-47b7-9fdd-d90e701c1a39")
+	)
+	(fp_line
+		(start -1 1.3)
+		(end 1 1.3)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3fbbd181-af65-4e39-9587-2002ff96c2d2")
+	)
+	(fp_arc
+		(start -2.4 -0.9)
+		(mid -2.35 -0.85)
+		(end -2.4 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "44be142c-19af-47e0-ae21-208988db67f1")
+	)
+	(fp_arc
+		(start -2.4 -0.8)
+		(mid -2.45 -0.85)
+		(end -2.4 -0.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5360fe9c-b421-442a-a2fe-dee9fefef43e")
+	)
+	(fp_rect
+		(start -1.95 -1.5)
+		(end 1.975 1.475)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "79699343-fd74-4703-8610-aaf5b33047c2")
+	)
+	(fp_line
+		(start -1.5 -1.3)
+		(end 1.5 -1.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "689faa36-5c6b-4947-b329-aee01e46075a")
+	)
+	(fp_line
+		(start -1.5 1.3)
+		(end -1.5 -1.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "de76d2be-d540-4e5f-aa44-f8f455977940")
+	)
+	(fp_line
+		(start 1.5 -1.3)
+		(end 1.5 1.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6b8f3e41-d650-4ddd-ad17-2213b651f01d")
+	)
+	(fp_line
+		(start 1.5 1.3)
+		(end -1.5 1.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f3916e80-67db-46ea-90ff-838594731fc6")
+	)
+	(pad "1" smd rect
+		(at -1.575 -0.85 90)
+		(size 0.6 0.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "880f7d57-8978-490c-84e7-e2c9da37d2da")
+	)
+	(pad "2" smd rect
+		(at 1.575 -0.85 90)
+		(size 0.6 0.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e2e39b7d-4f3f-493b-bfdc-c1d559d110a8")
+	)
+	(pad "3" smd rect
+		(at -1.575 0.85 90)
+		(size 0.6 0.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "27399f5b-2627-44e7-95d6-e47346628687")
+	)
+	(pad "4" smd rect
+		(at 1.575 0.85 90)
+		(size 0.6 0.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bc9f20c7-0ff8-4c05-93da-7bfcb7dc591d")
+	)
+	(pad "5" smd rect
+		(at -1.725 0)
+		(size 0.35 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "68e97e1f-3c78-4b72-a854-5c38ed1bc9c9")
+	)
+	(pad "6" smd rect
+		(at 1.725 0)
+		(size 0.35 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "20e0856b-c237-419a-a022-9489bff5e493")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/435151014824_a934378ac9.stp"
+		(offset
+			(xyz 0 0 0.4799999821)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
